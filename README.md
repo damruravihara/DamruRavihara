@@ -20,7 +20,7 @@ Forecasts dengue four weeks ahead for 25 Sri Lankan districts and shows exactly 
 
 ### [Bank marketing MLOps](https://github.com/damruravihara/mlops-bank-marketing)
 
-Predicts which bank customers will say yes. The model is the small part. The rest is what keeps it honest: a quality gate, canary releases on Azure, drift checks and automatic retraining.
+Predicts which bank customers will say yes. I built it in an MLOps workshop, from the instructor's template. The model is the small part. The rest is what keeps it honest: a quality gate, canary releases on Azure, drift checks and automatic retraining.
 
 ### Known issues
 
