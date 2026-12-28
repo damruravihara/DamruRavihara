@@ -2,6 +2,12 @@
 
 I'm a software engineer in Sri Lanka. I make desktop, web and Android apps, and lately machine learning models. One of them is about mosquitoes, which is why there's one on my name.
 
+<!--score-->
+**[Swat the mosquito](https://github.com/damruravihara/DamruRavihara/issues/new?title=swat&body=Press+the+green+button+to+swing.)**. Nobody has got it yet.
+
+The coil burns down when I don't push code. It has 7 days left.
+<!--/score-->
+
 ### [Windhover](https://github.com/damruravihara/windhover)
 
 I had email to answer, so I wrote an email client. It runs on Windows, works offline, blocks remote images until you allow them, and doesn't track you. The core is Rust and the interface is React, held together by Tauri. It's an early preview, so keep your old mail app around.
