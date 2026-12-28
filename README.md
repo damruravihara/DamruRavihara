@@ -3,7 +3,7 @@
 I'm a software engineer in Sri Lanka. I make desktop, web and Android apps, and lately machine learning models. One of them is about mosquitoes, which is why there's one on my name.
 
 <!--score-->
-**[Swat the mosquito](https://github.com/damruravihara/DamruRavihara/issues/new?title=swat&body=Press+the+green+button+to+swing.)**. Swatted once, most recently by [damruravihara](https://github.com/damruravihara). It came back.
+**[Swat the mosquito](https://github.com/damruravihara/DamruRavihara/issues/new?title=swat&body=Press+the+green+button+to+swing.)**. Swatted 2 times, most recently by [damruravihara](https://github.com/damruravihara). It came back.
 
 The coil burns down when I don't push code. It has 7 days left.
 <!--/score-->
