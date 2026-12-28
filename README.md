@@ -27,6 +27,7 @@ Predicts which bank customers will say yes. I built it in an MLOps workshop, fro
 - I have a public repo called [`inventory_mangement`](https://github.com/damruravihara/inventory_mangement). I've seen it. It stays.
 - [NicScannerApp](https://github.com/damruravihara/NicScannerApp) has exactly one commit, and it's called "first commit". I was an optimist.
 - GitHub gave me the YOLO badge for merging without a review. I'd like to thank my reviewer, nobody.
+- Yes, I've seen the One Punch Man mosquito episode. He only needed one hit. Mine keeps coming back.
 
 ### Contact
 

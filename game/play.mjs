@@ -8,6 +8,7 @@ const { GITHUB_TOKEN, GITHUB_REPOSITORY = 'damruravihara/DamruRavihara' } = proc
 const API = process.env.GITHUB_API_URL ?? 'https://api.github.com';
 const [OWNER] = GITHUB_REPOSITORY.split('/');
 const COIL_DAYS = 7;
+const BOSS_DAYS = 10;
 const PENDING = `${process.env.RUNNER_TEMP ?? '/tmp'}/swats.json`;
 
 async function gh(path, method = 'GET', body) {
@@ -32,6 +33,8 @@ if (process.argv[2] === 'close') {
 
 const state = JSON.parse(readFileSync('game/state.json', 'utf8'));
 
+const idleBefore = state.idle;
+
 // Every open "swat" issue counts, so none are lost when several arrive at once.
 const open = await gh(`/repos/${GITHUB_REPOSITORY}/issues?state=open&sort=created&direction=asc&per_page=100`);
 const swats = open.filter((i) => !i.pull_request && i.title.trim().toLowerCase() === 'swat');
@@ -52,9 +55,12 @@ try {
   console.warn('Kept the old coil:', e.message);
 }
 
-// The hit scene stays up until the nightly run.
+// The hit and comeback scenes stay up until the next nightly run.
+const nightly = process.env.GITHUB_EVENT_NAME === 'schedule';
 if (counted.length) state.fresh = true;
-else if (process.env.GITHUB_EVENT_NAME === 'schedule') state.fresh = false;
+else if (nightly) state.fresh = false;
+if (idleBefore >= BOSS_DAYS && state.idle < COIL_DAYS) state.comeback = true;
+else if (nightly || counted.length) state.comeback = false;
 
 writeFileSync('game/state.json', JSON.stringify(state, null, 2) + '\n');
 writeFileSync('header.svg', draw(state));
@@ -64,10 +70,15 @@ const block = /<!--score-->[\s\S]*<!--\/score-->/;
 if (!block.test(md)) throw new Error('README.md has lost its <!--score--> markers');
 writeFileSync('README.md', md.replace(block, () => `<!--score-->\n${score(state)}\n<!--/score-->`));
 
-function score({ swats, last, idle }) {
+function score({ swats, last, idle, fresh, comeback }) {
   const link = `https://github.com/${GITHUB_REPOSITORY}/issues/new?title=swat&body=Press+the+green+button+to+swing.`;
   const left = COIL_DAYS - idle;
-  const episode = left <= 0 ? 'Final Episode: The Swarm.' : swats ? `Episode ${swats}: It Came Back.` : 'Episode 1: It Begins.';
+  const title =
+    comeback ? 'He Pushed One Commit' : !swats ? 'It Begins' : fresh && swats % 5 === 0 ? 'That Was It?' : 'It Came Back';
+  const episode =
+    idle >= BOSS_DAYS ? 'Final Episode: It Got Bigger.'
+    : left <= 0 ? 'Final Episode: The Swarm.'
+    : `Episode ${Math.max(1, swats)}: ${title}${title.endsWith('?') ? '' : '.'}`;
   const guest = swats ? ` Guest star: [${last}](https://github.com/${last}).` : '';
   const coil =
     left <= 0
