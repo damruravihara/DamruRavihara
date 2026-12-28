@@ -1,11 +1,11 @@
-<img src="./header.svg" width="100%" alt="Damru Ravihara. A mosquito circles the name while a mosquito coil burns.">
+<img src="./header.svg" width="100%" alt="Damru Ravihara as an anime title card: a hero with an electric racket faces a giant mosquito at dusk">
 
-I'm a software engineer in Sri Lanka. I make desktop, web and Android apps, and lately machine learning models. One of them is about mosquitoes, which is why there's one on my name.
+I'm a software engineer in Sri Lanka. I make desktop, web and Android apps, and lately machine learning models. One of them is about mosquitoes. They took it personally.
 
 <!--score-->
-**[Swat the mosquito](https://github.com/damruravihara/DamruRavihara/issues/new?title=swat&body=Press+the+green+button+to+swing.)**. Swatted 2 times, most recently by [damruravihara](https://github.com/damruravihara). It came back.
+**Episode 2: It Came Back.** Guest star: [damruravihara](https://github.com/damruravihara). **[Swat the mosquito](https://github.com/damruravihara/DamruRavihara/issues/new?title=swat&body=Press+the+green+button+to+swing.)** to star in the next one.
 
-The coil burns down when I don't push code. It has 7 days left.
+The coil in the sky burns down when I don't push code. It has 7 days left. After that, the swarm.
 <!--/score-->
 
 ### [Windhover](https://github.com/damruravihara/windhover)
