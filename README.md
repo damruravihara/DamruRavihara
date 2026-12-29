@@ -3,7 +3,7 @@
 I'm a software engineer in Sri Lanka. I make desktop, web and Android apps, and lately machine learning models. One of them is about mosquitoes. They took it personally.
 
 <!--score-->
-**Episode 2: It Came Back.** Guest star: [damruravihara](https://github.com/damruravihara). **[Swat the mosquito](https://github.com/damruravihara/DamruRavihara/issues/new?title=swat&body=Press+the+green+button+to+swing.)** to star in the next one.
+**Episode 3: It Came Back.** Guest star: [anudawork](https://github.com/anudawork). **[Swat the mosquito](https://github.com/damruravihara/DamruRavihara/issues/new?title=swat&body=Press+the+green+button+to+swing.)** to star in the next one.
 
 The coil in the sky burns down when I don't push code. It has 7 days left. After that, the swarm.
 <!--/score-->
